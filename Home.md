@@ -1,2 +1,1 @@
-``Welcome to the Wallpaper-Engine wiki
-wa
+# Welcome to Wallpaper-Engine-CLI
